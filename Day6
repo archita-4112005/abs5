@@ -1,0 +1,14 @@
+def reverse_words(s: str) -> str:
+    # Step 1: Split by spaces (this removes multiple spaces automatically)
+    words = s.split()
+    
+    # Step 2: Reverse the list of words
+    reversed_words = words[::-1]
+    
+    # Step 3: Join with a single space
+    return " ".join(reversed_words)
+
+
+# Example usage
+s = "the sky is blue"
+print(reverse_words(s))  # Output: "blue is sky the"
